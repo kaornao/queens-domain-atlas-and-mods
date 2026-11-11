@@ -16,16 +16,16 @@
 - 游戏内地图修正包为 v0.6.2。只保留 **M 大地图、F10 小地图、F9 高亮总开关**；高亮类别、亮度、地图缩放／高度／分类、物品追踪和商店／魔导书翻页都在 M 面板用鼠标调整。普通互动与密门蓝光可以分别关闭。升级时运行包内 `Update.cmd`，保留原有配置。
 - 小地图使用游戏原版字体、凿边金框，移除网格和密集高差箭头；当前层道路优先加载，移动中也会载入，并显示版本与底图状态。纹理失败可在面板重载。场景三色高亮已获玩家确认；新地图与鼠标界面仍待重启后的实机验收。
 
-本次只更新仓库文件，未新建 Release 或标签。下方既有 Release 下载仍可使用；地图物品修正请同时应用上述覆盖包。游戏内显示、导航可通行性和帧率仍待实测。
+本次只更新仓库文件，未新建 Release 或标签。下方地图册 r2 已合并物品来源修正，下载 r2 后无需再应用旧地图覆盖包。游戏内显示、导航可通行性和帧率仍待实测。
 
 ## 地图册
 
-[下载 2D＋3D 地图册](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/atlas-2026.11.11/QueensDomain-Atlas-2D-3D-20261111.zip) · [地图版本说明](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/atlas-2026.11.11)
+[下载 2D＋3D 地图册](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/atlas-2026.11.11/QueensDomain-Atlas-2D-3D-20261111-r2.zip) · [地图版本说明](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/atlas-2026.11.11)
 
 完整解压后打开 `index.html`。顶栏切换 2D 与 3D，可沿用当前区域和两张图均收录的已选点位。
 
 - 2D 地图支持高度分层、分类筛选、物品搜索和底图下载。
-- 3D 地图提供原版模型浏览、自由飞行和实景步行，需要浏览器支持 WebGL 2。
+- 3D 地图 r2 提供原版模型、自由飞行和实景步行。左键拖动旋转，Shift＋左键／中键平移，滚轮缩放；旋转后点击保留楼层与剖视。需要 WebGL 2。
 - 包含 31 个主世界区域和 4 个可在列表中切换的独立场景。
 
 已检查 ZIP 完整性、地图资源，以及解压后的双向切换、点位定位、独立场景和实景操作。浏览器验证通过本机 HTTP 地址完成，双击本地文件的方式尚未实测。部分机关通行和楼层归属仍待游戏内核对。
@@ -48,6 +48,6 @@
 
 ## 文件校验与素材来源
 
-各 Release 附有 `SHA256SUMS.txt`，可核对下载文件的 SHA-256。
+地图册 r2 附同名 `.zip.sha256` 校验文件；初版与 Mod Release 使用 `SHA256SUMS.txt`。
 
 地图与 PAK 中的游戏数据、素材及商标归原权利人。UE4SS 使用其项目的 MIT 许可，相关许可随包提供。各下载包也附有 `COPYRIGHT.md`。
