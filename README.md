@@ -4,6 +4,19 @@
 
 本项目仅供个人学习、研究与技术交流，免费提供。游戏原始素材的权利归原权利人，具体权属、权利反馈和争议处理见 [版权与使用说明](COPYRIGHT.md)。
 
+## 物品与获取来源修正
+
+[下载地图修正覆盖包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/map-item-fix.zip) · [游戏内地图与追踪修正包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/QueensDomainHighlight-0.6.1.zip) · [全物品与来源数据](item-catalog.json)
+
+地图覆盖包解压后，复制到原地图 `index.html` 所在目录。2D、3D 页均新增“全物品与来源”：共收录 389 条原包背包物品数据，其中 321 条已关联获取来源，另 68 条保留“来源待核对”。未确认来源的内容可能涉及任务、进化、测试或未使用条目，不代表可以正常获得。
+
+- 商人翁巴达处列出 74 项商品、价格和开启条件；按交付银鸭、金鸭、机械鸭、上古石鸭小雕像的标志说明，另列持有物品和对话条件。
+- 女巫魔导书处单列 33 组密码、38 件奖励；密码均与原版校验值对应，不把生成装备标作地面拾取物。
+- 饰品筛选包含宝箱奖励、商人商品和魔导书来源；生命护符关联到尼亚希德岛地牢的原版宝箱。
+- 游戏内地图修正包为 v0.6.1，M 打开大图，选中商人或魔导书后用 `[` / `]` 翻看商品及密码。升级时运行包内 `Update.cmd`，保留原有配置。
+
+本次只更新仓库文件，未新建 Release 或标签。下方既有 Release 下载仍可使用；地图物品修正请同时应用上述覆盖包。游戏内显示、导航可通行性和帧率仍待实测。
+
 ## 地图册
 
 [下载 2D＋3D 地图册](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/atlas-2026.11.11/QueensDomain-Atlas-2D-3D-20261111.zip) · [地图版本说明](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/atlas-2026.11.11)
