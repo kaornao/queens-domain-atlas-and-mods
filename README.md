@@ -6,14 +6,15 @@
 
 ## 物品与获取来源修正
 
-[下载地图修正覆盖包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/map-item-fix.zip) · [游戏内地图与追踪修正包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/QueensDomainHighlight-0.6.1.zip) · [全物品与来源数据](item-catalog.json)
+[下载地图修正覆盖包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/map-item-fix.zip) · [游戏内地图与追踪修正包](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/QueensDomainHighlight-0.6.2.zip) · [全物品与来源数据](item-catalog.json)
 
 地图覆盖包解压后，复制到原地图 `index.html` 所在目录。2D、3D 页均新增“全物品与来源”：共收录 389 条原包背包物品数据，其中 321 条已关联获取来源，另 68 条保留“来源待核对”。未确认来源的内容可能涉及任务、进化、测试或未使用条目，不代表可以正常获得。
 
 - 商人翁巴达处列出 74 项商品、价格和开启条件；按交付银鸭、金鸭、机械鸭、上古石鸭小雕像的标志说明，另列持有物品和对话条件。
 - 女巫魔导书处单列 33 组密码、38 件奖励；密码均与原版校验值对应，不把生成装备标作地面拾取物。
 - 饰品筛选包含宝箱奖励、商人商品和魔导书来源；生命护符关联到尼亚希德岛地牢的原版宝箱。
-- 游戏内地图修正包为 v0.6.1，M 打开大图，选中商人或魔导书后用 `[` / `]` 翻看商品及密码。升级时运行包内 `Update.cmd`，保留原有配置。
+- 游戏内地图修正包为 v0.6.2。只保留 **M 大地图、F10 小地图、F9 高亮总开关**；高亮类别、亮度、地图缩放／高度／分类、物品追踪和商店／魔导书翻页都在 M 面板用鼠标调整。普通互动与密门蓝光可以分别关闭。升级时运行包内 `Update.cmd`，保留原有配置。
+- 小地图使用游戏原版字体、凿边金框，移除网格和密集高差箭头；当前层道路优先加载，移动中也会载入，并显示版本与底图状态。纹理失败可在面板重载。场景三色高亮已获玩家确认；新地图与鼠标界面仍待重启后的实机验收。
 
 本次只更新仓库文件，未新建 Release 或标签。下方既有 Release 下载仍可使用；地图物品修正请同时应用上述覆盖包。游戏内显示、导航可通行性和帧率仍待实测。
 
@@ -35,7 +36,7 @@
 
 | 下载 | 可调整内容 |
 | --- | --- |
-| [高亮 v0.5.0](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/mods-2026.11.11/QueensDomainHighlight-0.5.0.zip) | 拾取物、互动、密门、敌人和小地图分别开关，场景光点强度为原来的 0.1～3 倍 |
+| [地图与高亮 v0.6.2](https://github.com/kaornao/queens-domain-atlas-and-mods/raw/refs/heads/main/QueensDomainHighlight-0.6.2.zip) | 拾取物、互动、密门、敌人和小地图分别开关，场景光点强度为原来的 0.1～3 倍 |
 | [装备槽 v1.0.0](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/mods-2026.11.11/QueensDomainEquipmentSlots-1.0.0.zip) | 护符 3～10 格，武器与投掷武器各 3～5 格，按三类槽数选择一份 PAK |
 | [经验倍率 v1.0.0](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/mods-2026.11.11/QueensDomainExperience-1.0.0.zip) | 角色常规经验与战斗武器熟练度分别配置为 0～10 倍，默认各为 1.5 倍 |
 
