@@ -1,12 +1,14 @@
 # 女王魔域 Mod 与离线地图册
 
-**[下载 1.5.2 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.2/QueensDomainBundle-1.5.2.zip)**　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
+**[下载 1.5.3 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.3/QueensDomainBundle-1.5.3.zip)**　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
 
 **网盘备用下载**　[夸克网盘](https://pan.quark.cn/s/84862658f827?pwd=pvc3) `pvc3` · [百度网盘](https://pan.baidu.com/s/1oehWPR4pni3fI3l8RKojzg?pwd=w9ui) `w9ui` · [蓝奏云](https://wwbjh.lanzouu.com/b01i60q2je) `9tn7`
 
-**1.5.2 仅在 GitHub 发布。** 三个网盘保留此前版本，下载前请核对文件名。九个 Mod 与 1.5.1 相同，只用分离包的玩家无需重装。
+**1.5.3 已更新随地存档和背包两项。** [随地存档 1.5.0.0](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.3/QueensDomainSaveAnywhere-1.5.0.0.zip) · [背包分栏与拖拽装备 1.1.1.0](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.3/QueensDomainInventory-1.1.1.0.zip)。网盘另行同步，请核对文件版本。
 
-适用 Windows x64 游戏 **1.01.08a（13598）**。整合包 96.84 MB，包含地图、交互高亮、原生透视、锁定、背包分栏与拖拽装备、玩家 HUD 数值、随地存档、倍率与刷新、装备槽。每项都能单独选择。
+**先备份存档。新版 F5 设重生点，死亡或快捷重生会写入当前进度，不能撤销之前的操作。** 本版已做离线测试和安装回读，实际游戏内重生、场景加载和拖拽仍待验证。
+
+适用 Windows x64 游戏 **1.01.08a（13598）**。整合包 96.85 MB，包含地图、交互高亮、原生透视、锁定、背包分栏与拖拽装备、玩家 HUD 数值、随地存档、倍率与刷新、装备槽。每项都能单独选择。
 
 ## 安装与升级
 
@@ -14,11 +16,17 @@
 2. 核对路径，勾选想用的功能，点「应用选择」。从旧版本直接升级即可，无需先卸载。旧地图自带高亮，想继续用两项时请同时勾选地图和交互高亮。
 3. 取消勾选再应用即可暂时停用。减少、停用或卸载扩展槽位前，先卸下多出格子的装备并正常保存。用分离版升级时先更新装备槽，后更新倍率与刷新。
 
-默认按 M 打开大地图、F10 切换小地图、F2 切换交互高亮。随地存档请先到原版晶石碑保存一次，再使用 F5 保存、Insert 快读。没有 Insert 键时，可在安装器「设置与改键」或游戏内「设置 → 控制选项 → 键位绑定」中另选按键。快读会丢弃未保存的进度。
+默认按 M 打开大地图、F10 开关小地图、F2 切换交互高亮。
+
+### 随地存档与重生
+
+先在晶石碑保存一次，站稳后按 **F5**，看到「已设重生点」后，死亡选「继续」或按 **Insert** 会带着当前已记录的道具和机关进度回到安全点。普通怪和可复位机关按游戏自身规则处理。没有 Insert 键可在「设置与改键」或游戏内键位绑定中改键。关掉「启用重生点」后，F5 只保存进度。
+
+升级后请重新设点。旧坐标记录不会再把角色拉到未加载的区域。请勿用名称以 `QDRespawn_v1_` 开头的辅助文件替换 World 存档。遇到缺水、缺怪或掉出地图，停止保存，退出后备份，停用随地存档，从标题菜单读取正常存档。
 
 ### GitHub 自动更新
 
-**首次升级到 1.5.2**　如果旧版一直连接超时，请先从本页顶部手动下载 1.5.2 整合 ZIP，正常退出游戏，解压后运行安装器，保留勾选并点「应用选择」。即使九项 Mod 都已是当前版，也能单独升级更新程序。
+**从旧版升级**　若旧版检查更新一直超时，手动下载顶部的 1.5.3 整合包，退出游戏，解压后运行安装器，保留勾选并点「应用选择」。1.5.2 可自动获取本版增量包。
 
 需要自动更新时，在整合安装器勾选「GitHub 自动更新」，点「应用选择」。默认关闭，无需 GitHub 账号。照常从 Steam 或游戏 EXE 启动，在标题菜单读档前即可查看更新进度。已是最新版本时窗口会自行关闭。
 
@@ -28,13 +36,13 @@
 
 **GitHub API 直连**　从 1.5.2 起，更新程序先向 `api.github.com` 查询正式版，再按附件编号获取签名清单和更新包。只要 API 和 GitHub 附件服务可用，即使发布页打不开，也可以更新。无需填写 Token，沿用系统网络设置。
 
-**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2)下载 `QueensDomainBundle-1.5.2.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
+**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3)下载 `QueensDomainBundle-1.5.3.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
 
 ### 背包功能特别说明
 
-在整合安装器勾选「背包分栏与拖拽装备」。安装器里的「分栏与拖拽设置」和游戏内「设置 → 控制选项」都能分别开关这两项，不占用快捷键。
+可直接勾选安装内置版。若想用 **TheWackyKnight** 的原作，从下方页面自行下载，再打开「分栏与拖拽设置」，点击「导入原作 ZIP 或 Lua」，选择 ZIP 或解压后的 `Scripts/main.lua`，点「安装或更新」。可单独导入一项，另一项沿用内置版。可识别的本机 1.0.3.0 合并脚本会保留。
 
-新版背包分栏和拖拽装备基于《女王魔域》原生菜单独立实现。两项功能的灵感来自 **TheWackyKnight** 在 Nexus Mods 发布的作品，感谢原作者。本版不含两份原作脚本。
+安装包不含这两份原作。导入的脚本会随游戏启动，请只选择可信来源。要移除导入副本，可点「改用内置版」再安装。
 
 - [背包分栏 · Inventory Columns](https://www.nexusmods.com/queensdomain/mods/18)
 - [拖拽装备 · Drag to Equip](https://www.nexusmods.com/queensdomain/mods/20)
@@ -43,10 +51,11 @@
 
 ## 更新日志
 
-[1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
+[1.5.3 重生与拖拽更新公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3) · [1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
 
 | 整合版 | 主要变化 |
 | --- | --- |
+| 1.5.3 | 随地存档改为保留进度的重生模式，调整背包拖拽，支持本地导入原作。 |
 | 1.5.2 | 新增 GitHub API 直连与发布页回退。可单独升级自动更新程序。 |
 | 1.5.1 | 整合版统一为九项。背包两项独立实现，加入启动更新窗口和网盘入口。 |
 | 1.5.0 | 可选 GitHub 自动更新，修复设置页高亮反复跳动。 |
@@ -59,7 +68,7 @@
 
 ## 历史下载
 
-**游戏内 Mod 请匹配对应游戏版本。** 老包中的 F9 等快捷键和更新入口属于当时版本。当前游戏优先使用 [1.5.2](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2)。
+**游戏内 Mod 请匹配对应游戏版本。** 老包中的 F9 等快捷键和更新入口属于当时版本。当前游戏优先使用 [1.5.3](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3)。
 
 | 游戏或地图版本 | 下载与当时的说明 |
 | --- | --- |
