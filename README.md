@@ -1,16 +1,18 @@
 # 女王魔域 Mod 与离线地图册
 
-**[下载 1.5.6 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.6/QueensDomainBundle-1.5.6.zip)**　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
+**[下载 1.5.11 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.11/QueensDomainBundle-1.5.11.zip)**　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.11)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
 
 **网盘备用下载**　[夸克网盘](https://pan.quark.cn/s/84862658f827?pwd=pvc3) `pvc3` · [百度网盘](https://pan.baidu.com/s/1oehWPR4pni3fI3l8RKojzg?pwd=w9ui) `w9ui` · [蓝奏云](https://wwbjh.lanzouu.com/b01i60q2je) `9tn7`
 
-**1.5.6 优化交互高亮。** 减少原地重复查询和跑图补查，改善敌人和 NPC 靠近时偶尔漏标的问题。从 1.5.5 升级只需更新整合版或[交互高亮 0.7.8.55](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.6/QueensDomainHighlight-0.7.8.55.zip)。网盘另行同步，请核对文件版本。
+**1.5.11 更新九个组件的安装和卸载保护。** 同一游戏目录只允许一个安装器写入。检查 UE4SS 共用依赖、PAK 资源、可识别的脚本 Hook 和快捷键。卸载时保留其他 Mod 仍需的文件及来源不明的替换文件。网盘另行同步，请核对文件版本。
 
-仍在使用 1.5.3 分离版的玩家，如装了随地存档，请一并更新至 [1.5.0.1](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.6/QueensDomainSaveAnywhere-1.5.0.1.zip)，包含 1.5.4 的存档闪退修复。
+使用分离版时，请更新已安装的各项。存档或重生键被其他 Mod 占用时会暂时留空，请在设置里另选按键。更换第三方 PAK 后请重新应用相关组件。动态 Hook 和原生插件仍需逐项核对。
 
 **先备份存档。F5 设重生点，死亡或快捷重生会写入当前进度，不能撤销之前的操作。** 升级后先在晶石碑保存，再到安全地面重新按 F5。
 
-适用 Windows x64 游戏 **1.01.08a（13598）**。整合包 96.85 MB，包含地图、交互高亮、原生透视、锁定、背包分栏与拖拽装备、玩家 HUD 数值、随地存档、倍率与刷新、装备槽。每项都能单独选择。
+适用 Windows x64 游戏 **1.01.08a（13598）**。整合包 98.72 MB，包含地图、交互高亮、原生透视、锁定、背包分栏与拖拽装备、玩家 HUD 数值、随地存档、倍率与刷新、装备槽。每项都能单独选择。
+
+初装时「常用四项」包含随地存档和倍率与刷新。角色经验、战斗武器熟练度和随机基础掉率默认 1.5 倍，普通敌人仅在休息时刷新。只需要界面功能时可单独勾选地图或 HUD。
 
 ## 安装与升级
 
@@ -28,7 +30,7 @@
 
 ### GitHub 自动更新
 
-**从旧版升级**　开启自动更新的 1.5.4、1.5.5 可下载约 4.84 MB 的增量包。更早版本使用完整包。若检查更新一直超时，退出游戏，手动下载顶部的 1.5.6 整合包，解压后运行安装器，保留勾选并点「应用选择」。
+**从旧版升级**　开启自动更新的 1.5.5、1.5.6 可下载约 6.71 MB 的增量包。更早版本使用完整包。若检查更新一直超时，退出游戏，手动下载顶部的 1.5.11 整合包，解压后运行安装器，保留勾选并点「应用选择」。
 
 需要自动更新时，在整合安装器勾选「GitHub 自动更新」，点「应用选择」。默认关闭，无需 GitHub 账号。照常从 Steam 或游戏 EXE 启动，在标题菜单读档前即可查看更新进度。已是最新版本时窗口会自行关闭。
 
@@ -38,7 +40,7 @@
 
 **GitHub API 直连**　从 1.5.2 起，更新程序先向 `api.github.com` 查询正式版，再按附件编号获取签名清单和更新包。只要 API 和 GitHub 附件服务可用，即使发布页打不开，也可以更新。无需填写 Token，沿用系统网络设置。
 
-**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6)下载 `QueensDomainBundle-1.5.6.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
+**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.11)下载 `QueensDomainBundle-1.5.11.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
 
 ### 背包功能特别说明
 
@@ -53,10 +55,11 @@
 
 ## 更新日志
 
-[1.5.6 交互高亮优化公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6) · [1.5.5 地图传送修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.5) · [1.5.4 随地存档修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.4) · [1.5.3 重生与拖拽更新公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3) · [1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
+[1.5.11 安装保护和实测范围](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.11) · [1.5.6 交互高亮优化公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6) · [1.5.5 地图传送修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.5) · [1.5.4 随地存档修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.4) · [1.5.3 重生与拖拽更新公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3) · [1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
 
 | 整合版 | 主要变化 |
 | --- | --- |
+| 1.5.11 | 目录互斥，保护共用依赖，检测资源与输入冲突，修正切换角色后 HUD 伤害值残留。 |
 | 1.5.6 | 优化交互高亮，减少原地和跑图时的重复查询，改善敌人及 NPC 主动靠近时的漏标。 |
 | 1.5.5 | 修复部分外岛点位误走地下入口，调整多层区域传送。加载失败时在画面下方显示原因和返回结果。 |
 | 1.5.4 | 修复随地存档读取槽名时可能闪退的问题，调整快捷重生的关卡判断。 |
