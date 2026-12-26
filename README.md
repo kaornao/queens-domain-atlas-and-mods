@@ -1,10 +1,10 @@
 # 女王魔域 Mod 与离线地图册
 
-**[下载 1.5.16 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.16/QueensDomainBundle-1.5.16.zip)**　·　[独立地图 0.7.10.48](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.16/QueensDomainMap-0.7.10.48.zip)　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.16)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
+**[下载 1.5.18 九项整合安装器](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.18/QueensDomainBundle-1.5.18.zip)**　·　[独立地图 0.7.10.48](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.18/QueensDomainMap-0.7.10.48.zip)　·　[更新公告与九个分离包](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.18)　·　[离线地图册 r6](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/release-2026.11.13/QueensDomain-Atlas-2D-3D-r6.zip)
 
 **网盘备用下载**　[夸克网盘](https://pan.quark.cn/s/84862658f827?pwd=pvc3) `pvc3` · [百度网盘](https://pan.baidu.com/s/1oehWPR4pni3fI3l8RKojzg?pwd=w9ui) `w9ui` · [蓝奏云](https://wwbjh.lanzouu.com/b01i60q2je) `9tn7`
 
-**修复地图传送后房间、平台或宝箱没有载入的问题。** 包括沃达索镜片所在的外岛区域。传送前和落地后都会检查所需区域，缺失时尝试补载。请等画面下方显示传送结果。整合安装器也修复了旧版占用更新锁时立即失败的问题。网盘另行同步，请核对版本。
+**修复整合安装器在已启用独立“仅休息刷新”后打开时报“给定关键字不在字典中”的问题。** 1.5.18 修正了组件状态读取和窗口检查进度显示，独立候选与九项整合版可以同时保留，已经装好的 Mod 不会被无故卸载或改写。本次只更新整合安装器，九个游戏内组件与 1.5.16 相同。网盘另行同步，请核对版本。
 
 使用分离版时，请更新已安装的各项。存档或重生键被其他 Mod 占用时会暂时留空，请在设置里另选按键。更换第三方 PAK 后请重新应用相关组件。动态 Hook 和原生插件仍需逐项核对。
 
@@ -12,7 +12,7 @@
 
 适用 Windows x64 游戏 **1.01.08a（13598）**。整合包 98.77 MB，包含地图、交互高亮、原生透视、锁定、背包分栏与拖拽装备、玩家 HUD 数值、随地存档、倍率与刷新、装备槽。每项都能单独选择。
 
-[下载校验值](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.16/SHA256SUMS.txt) · 整合包 SHA-256 为 `8d91a8690f8270a1ba353967e6eb94c92cb97d74c97c03b5df720adbfd88e1ab`。
+[下载校验值](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/download/v1.5.18/SHA256SUMS.txt) · 整合包 SHA-256 为 `24aa90564cf411eff3a41b500718c4745dd302ed9227f9a05f03d6a42c319266`。
 
 初装时「常用四项」包含随地存档和倍率与刷新。角色经验、战斗武器熟练度和随机基础掉率默认 1.5 倍，普通敌人仅在休息时刷新。只需要界面功能时可单独勾选地图或 HUD。
 
@@ -32,7 +32,7 @@
 
 ### GitHub 自动更新
 
-**从旧版升级**　整合版 1.5.15、1.5.11 开启自动更新后可下载约 5.21 MB 的增量。其他支持更新的旧版使用完整包。检查更新超时时，退出游戏，下载顶部的 1.5.16 整合包，完整解压后运行，核对勾选项并点「应用选择」。
+**从旧版升级**　整合版 1.5.16、1.5.15 开启自动更新后可下载约 5.21 MB 的增量。其他支持更新的旧版使用完整包。检查更新超时时，退出游戏，下载顶部的 1.5.18 整合包，完整解压后运行，核对勾选项并点「应用选择」。
 
 需要自动更新时，在整合安装器勾选「GitHub 自动更新」，点「应用选择」。默认关闭，无需 GitHub 账号。照常从 Steam 或游戏 EXE 启动，在标题菜单读档前即可查看更新进度。已是最新版本时窗口会自行关闭。
 
@@ -42,7 +42,7 @@
 
 **GitHub API 直连**　从 1.5.2 起，更新程序先向 `api.github.com` 查询正式版，再按附件编号获取签名清单和更新包。只要 API 和 GitHub 附件服务可用，即使发布页打不开，也可以更新。无需填写 Token，沿用系统网络设置。
 
-**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.16)下载 `QueensDomainBundle-1.5.16.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
+**遇到限流或连接失败**　程序会尝试原发布地址。仍然失败可稍后重试，或从[发布页](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.18)下载 `QueensDomainBundle-1.5.18.zip`。增量包和更新清单由程序处理，Source code 是仓库快照。
 
 ### 背包功能特别说明
 
@@ -57,10 +57,11 @@
 
 ## 更新日志
 
-[1.5.16 地图传送与安装更新修复](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.16) · [1.5.15 稳定性修复与分离版下载](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.15) · [1.5.11 安装保护和实测范围](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.11) · [1.5.6 交互高亮优化公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6) · [1.5.5 地图传送修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.5) · [1.5.4 随地存档修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.4) · [1.5.3 重生与拖拽更新公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3) · [1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
+[1.5.18 修复整合安装器与独立候选共用时的打开报错](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.18) · [1.5.16 地图传送与安装更新修复](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.16) · [1.5.15 稳定性修复与分离版下载](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.15) · [1.5.11 安装保护和实测范围](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.11) · [1.5.6 交互高亮优化公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.6) · [1.5.5 地图传送修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.5) · [1.5.4 随地存档修复公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.4) · [1.5.3 重生与拖拽更新公告](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.3) · [1.5.2 更新公告及升级办法](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.2) · [1.5.1 和此前版本的完整记录](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.1)
 
 | 整合版 | 主要变化 |
 | --- | --- |
+| 1.5.18 | 修复已启用独立“仅休息刷新”时整合安装器打开报“给定关键字不在字典中”，补齐窗口检查进度；游戏组件不变。 |
 | 1.5.16 | 修复外岛镜片房间缺失、传错楼层和落点不稳，改进安装器等待旧版退出时的提示与重试。 |
 | 1.5.15 | 调整 UE4SS 按键和旧背包回调，修复切场后的地图控件清理、锁定重试及背包开关提示。 |
 | 1.5.11 | 目录互斥，保护共用依赖，检测资源与输入冲突，修正切换角色后 HUD 伤害值残留。 |
@@ -80,7 +81,7 @@
 
 ## 历史下载
 
-**游戏内 Mod 请匹配对应游戏版本。** 老包中的 F9 等快捷键和更新入口属于当时版本。当前游戏优先使用 [1.5.16](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.16)。
+**游戏内 Mod 请匹配对应游戏版本。** 老包中的 F9 等快捷键和更新入口属于当时版本。当前游戏优先使用 [1.5.18](https://github.com/kaornao/queens-domain-atlas-and-mods/releases/tag/v1.5.18)。
 
 | 游戏或地图版本 | 下载与当时的说明 |
 | --- | --- |
